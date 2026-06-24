@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soranno's Restaurant — A Taste of Italy in Port Credit</title>
+<meta name="description" content="Soranno's is a family-run Italian restaurant in the heart of Port Credit, Mississauga. Homemade comfort food, dine-in, takeout, catering and private events. (905) 990-6746." />
+<meta name="theme-color" content="#190d08" />
+<link rel="canonical" href="https://www.sorannosrestaurant.com/" />
+<meta property="og:title" content="Soranno's Restaurant — A Taste of Italy in Port Credit" />
+<meta property="og:description" content="Family-run Italian comfort food in Port Credit, Mississauga. Dine in, take out, or let us cater your table." />
+<meta property="og:type" content="restaurant" />
+<meta property="og:image" content="https://static.wixstatic.com/media/3b8d86_f3d628f56dd24a849d340a6eb0064881~mv2.png/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/p.png" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23190d08'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23c0392b' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<!-- ===== Nav (shared) ===== -->
+<header class="nav">
+  <a href="index.html" class="nav__logo" aria-label="Soranno's home">Soranno<b>'s</b></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="index.html" class="nav__link active">Home</a>
+    <a href="our-story.html" class="nav__link">Our Story</a>
+    <a href="menu.html" class="nav__link">Menu</a>
+    <a href="experiences.html" class="nav__link">Experiences</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </nav>
+  <div class="nav__cta">
+    <a href="reservations.html" class="btn">Reserve a Table <span class="ar">↗</span></a>
+  </div>
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== Fullscreen menu (shared) ===== -->
+<div class="menu-overlay">
+  <div class="menu-overlay__top">
+    <span class="nav__logo">Soranno<b>'s</b></span>
+  </div>
+  <nav class="menu-overlay__list" aria-label="Overlay">
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="index.html"><span class="menu-overlay__num">01</span> Home</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="our-story.html"><span class="menu-overlay__num">02</span> Our Story</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="menu.html"><span class="menu-overlay__num">03</span> Menu</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="experiences.html"><span class="menu-overlay__num">04</span> Experiences</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="reservations.html"><span class="menu-overlay__num">05</span> Reservations</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="contact.html"><span class="menu-overlay__num">06</span> Contact</a></div>
+  </nav>
+  <div class="menu-overlay__foot">
+    <span>341 Lakeshore Road East · Port Credit, Mississauga</span>
+    <span><a href="tel:905-990-6746">(905) 990-6746</a> · <a href="mailto:sorannosrestaurant@gmail.com">Email us</a></span>
+    <span><a href="https://www.instagram.com/sorannosrestaurant/" target="_blank" rel="noopener">@sorannosrestaurant</a></span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero__media">
+      <img src="https://images.pexels.com/photos/15094215/pexels-photo-15094215/free-photo-of-pasta-on-a-black-plate.jpeg?auto=compress&cs=tinysrgb&w=2400" alt="A plate of Italian pasta in a rich sauce" />
+    </div>
+    <div class="hero__inner">
+      <div class="hero__kicker">
+        <span class="tricolore" aria-hidden="true"></span>
+        <span class="eyebrow eyebrow--num">Port Credit · Mississauga</span>
+      </div>
+      <h1 class="hero__title reveal-lines">
+        <span class="line"><span>A taste of</span></span>
+        <span class="line"><span class="em">Italy.</span></span>
+        <span class="scriptline">right here in Port Credit</span>
+      </h1>
+      <p class="hero__lead">Delicious homemade Italian food in the heart of Port Credit, Mississauga — available for in-person dining, takeout, private parties and event catering.</p>
+      <div class="hero__actions">
+        <a href="menu.html" class="btn">See the Menu <span class="ar">↗</span></a>
+        <a href="reservations.html" class="btn btn--ghost">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero__scroll">Scroll · pull up a chair</div>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee marquee--red" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Homemade pasta</span><span>Slow-cooked lamb</span><span>Wood-fed comfort</span><span>Family owned</span><span>Buon appetito</span>
+    </div>
+  </div>
+
+  <!-- ===== Welcome / intro ===== -->
+  <section class="section section--paper">
+    <div class="wrap split">
+      <div class="split__media" data-reveal>
+        <img src="https://static.wixstatic.com/media/3b8d86_773900f94806421791dcde2cb927ce29~mv2.jpg/v1/fill/w_1000,h_1180,al_c,q_90,enc_auto/p.jpg" alt="A Soranno's table set with their signature patterned plates" />
+        <span class="tag">Tony &amp; Nadia · since the family table</span>
+      </div>
+      <div class="split__body">
+        <span class="eyebrow eyebrow--num">01 — Welcome</span>
+        <h2 class="display">A little gem<br>in the neighbourhood.</h2>
+        <p>Soranno's Restaurant is a small family operated restaurant owned by husband and wife, Tony and Nadia Soranno. With over <strong>25 years of experience</strong> in the restaurant industry and their love of quality Italian food, they invite you to share a little taste of Italy, right here in Port Credit.</p>
+        <p>Soranno's embodies the spirit of Italian food and culture — family and friends coming together to relax and chat over a bottle of wine, cheer on a Juventus match, and ultimately to enjoy Tony's cooking and company.</p>
+        <a href="our-story.html" class="link-arrow">Read our story <span class="ar">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== A peek inside (photo strip) ===== -->
+  <section class="section section--tight" style="padding-bottom:0">
+    <div class="wrap section-head" data-reveal style="margin-bottom:1.6rem">
+      <span class="eyebrow eyebrow--num">A peek inside</span>
+      <h2 class="display" style="font-size:clamp(2rem,4.6vw,3.6rem)">The room. The table. The food.</h2>
+    </div>
+  </section>
+  <div class="marquee marquee--film" aria-hidden="true">
+    <div class="marquee__track filmstrip__track">
+      <img src="https://static.wixstatic.com/media/3b8d86_f3d628f56dd24a849d340a6eb0064881~mv2.png/v1/fill/w_820,h_600,al_c,q_85,enc_auto/p.png" alt="" />
+      <img src="https://static.wixstatic.com/media/3b8d86_ddd8e9eccd004c8d9a784be268075127~mv2.jpg/v1/fill/w_820,h_600,al_c,q_85,enc_auto/p.jpg" alt="" />
+      <img src="https://static.wixstatic.com/media/3b8d86_5c0b2c21652c4be3af93149c823b2c59~mv2.jpg/v1/fill/w_820,h_600,al_c,q_85,enc_auto/p.jpg" alt="" />
+      <img src="https://static.wixstatic.com/media/3b8d86_5c8b53a76cab46fe87dbeb3c6168b85e~mv2.jpg/v1/fill/w_820,h_600,al_c,q_85,enc_auto/p.jpg" alt="" />
+      <img src="https://static.wixstatic.com/media/3b8d86_773900f94806421791dcde2cb927ce29~mv2.jpg/v1/fill/w_820,h_600,al_c,q_85,enc_auto/p.jpg" alt="" />
+    </div>
+  </div>
+
+  <!-- ===== Chapter interstitial ===== -->
+  <section class="chapter">
+    <div class="chapter__media">
+      <img src="https://static.wixstatic.com/media/3b8d86_5c0b2c21652c4be3af93149c823b2c59~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_85,enc_auto/photo.jpg" alt="Italian ingredients on a rustic table" />
+    </div>
+    <div data-reveal>
+      <div class="chapter__label">Chapter 01 — Where it begins</div>
+      <h2 class="chapter__title">From Puglia,<br>with <em>love.</em></h2>
+      <p class="chapter__sub">Tony grew up near the water in Puglia, Italy. Port Credit reminds him of home — and that feeling is on every plate.</p>
+    </div>
+    <div class="chapter__credit">Photography · Soranno's Restaurant</div>
+  </section>
+
+  <!-- ===== Signature plates ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow eyebrow--num">02 — Signature plates</span>
+        <h2 class="display">What we're known for.</h2>
+        <p>A few of the plates our regulars keep coming back for — made in-house, generous, and meant to be shared. Tap a dish to take a closer look.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="known" data-reveal data-reveal-delay="1">
+          <div class="known__media"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=820&h=620&fit=crop&q=80&auto=format" alt="Pesto pasta with cherry tomatoes" loading="lazy" /></div>
+          <h3 class="known__head"><button class="known__bar" type="button" aria-expanded="false" aria-controls="known-1">
+            <span class="known__name">Pesto Pasta</span>
+            <span class="known__plus" aria-hidden="true"></span>
+          </button></h3>
+          <div class="known__panel" id="known-1" aria-hidden="true"><div class="known__panelinner"><p>Nut-free basil pesto with cheese and garlic, tossed through fresh pasta and finished with parmesan.</p></div></div>
+        </article>
+        <article class="known" data-reveal data-reveal-delay="2">
+          <div class="known__media"><img src="https://images.unsplash.com/photo-1597131628347-c769fc631754?w=820&h=620&fit=crop&q=80&auto=format" alt="Penne in a rosé tomato sauce with herbs" loading="lazy" /></div>
+          <h3 class="known__head"><button class="known__bar" type="button" aria-expanded="false" aria-controls="known-2">
+            <span class="known__name">Penne alla Vodka</span>
+            <span class="known__plus" aria-hidden="true"></span>
+          </button></h3>
+          <div class="known__panel" id="known-2" aria-hidden="true"><div class="known__panelinner"><p>Silky vodka rosé sauce with pancetta and garlic — rich, comforting, and a guest favourite.</p></div></div>
+        </article>
+        <article class="known" data-reveal data-reveal-delay="3">
+          <div class="known__media"><img src="https://images.unsplash.com/photo-1633337474564-1d9478ca4e2e?w=820&h=620&fit=crop&q=80&auto=format" alt="Creamy alfredo pasta with parmesan" loading="lazy" /></div>
+          <h3 class="known__head"><button class="known__bar" type="button" aria-expanded="false" aria-controls="known-3">
+            <span class="known__name">Pasta Alfredo</span>
+            <span class="known__plus" aria-hidden="true"></span>
+          </button></h3>
+          <div class="known__panel" id="known-3" aria-hidden="true"><div class="known__panelinner"><p>Creamy alfredo with mushrooms, onions and garlic, finished with garlic bread and parmesan.</p></div></div>
+        </article>
+      </div>
+      <div style="margin-top:2.4rem" data-reveal><a href="menu.html" class="btn btn--ghost">View the full menu <span class="ar">↗</span></a></div>
+    </div>
+  </section>
+
+  <!-- ===== Facts strip ===== -->
+  <section class="section section--tight section--paper">
+    <div class="wrap facts">
+      <div data-reveal><div class="fact__num"><span data-count="25" data-suffix="+">25+</span></div><div class="fact__label">Years in the kitchen</div></div>
+      <div data-reveal data-reveal-delay="1"><div class="fact__num"><span data-count="100" data-suffix="%">100%</span></div><div class="fact__label">Family owned &amp; run</div></div>
+      <div data-reveal data-reveal-delay="2"><div class="fact__num"><span data-count="40" data-suffix="+">40+</span></div><div class="fact__label">Dishes made in-house</div></div>
+      <div data-reveal data-reveal-delay="3"><div class="fact__num"><span data-count="3">3</span></div><div class="fact__label">Delivery partners</div></div>
+    </div>
+  </section>
+
+  <!-- ===== Delivery ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow eyebrow--num">03 — Can't make it in?</span>
+        <h2 class="display">We'll come to you.</h2>
+        <p>Order Soranno's for delivery or pickup through your favourite app.</p>
+      </div>
+      <div class="delivery">
+        <a class="delivery__card" href="https://www.doordash.com/store/soranno's-mississauga-23065019/?pickup=false" target="_blank" rel="noopener" data-reveal>
+          <span class="delivery__meta">Delivery</span><span class="delivery__name">DoorDash</span><span class="link-arrow">Order now <span class="ar">→</span></span>
+        </a>
+        <a class="delivery__card" href="https://www.skipthedishes.com/sorannos-341-lakeshore-road-east" target="_blank" rel="noopener" data-reveal data-reveal-delay="1">
+          <span class="delivery__meta">Delivery</span><span class="delivery__name">Skip the Dishes</span><span class="link-arrow">Order now <span class="ar">→</span></span>
+        </a>
+        <a class="delivery__card" href="https://www.ubereats.com/ca/store/sorannos/-TlJHARNWV-1SRSMKIVakw?diningMode=DELIVERY" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">
+          <span class="delivery__meta">Delivery</span><span class="delivery__name">Uber Eats</span><span class="link-arrow">Order now <span class="ar">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reserve CTA chapter ===== -->
+  <section class="chapter">
+    <div class="chapter__media">
+      <img src="https://static.wixstatic.com/media/3b8d86_ddd8e9eccd004c8d9a784be268075127~mv2.jpg/v1/fill/w_1920,h_1280,al_c,q_88,enc_auto/p.jpg" alt="A homemade Italian dish at Soranno's, ready to serve" />
+    </div>
+    <div data-reveal>
+      <div class="chapter__label">Chapter 02 — Pull up a chair</div>
+      <h2 class="chapter__title">Your table<br>is <em>waiting.</em></h2>
+      <p class="chapter__sub">Whether it's date night, a family Sunday, or a corporate dinner — we'll get you the best seats we can.</p>
+      <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:center">
+        <a href="reservations.html" class="btn">Reserve a Table <span class="ar">↗</span></a>
+        <a href="tel:905-990-6746" class="btn btn--ghost">Call (905) 990-6746</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Hours + location ===== -->
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow eyebrow--num">04 — Find us</span>
+        <h2 class="display">Come find your table.</h2>
+        <p>In the heart of Port Credit on Lakeshore Road East — open six days a week for dinner, weekend lunch, and delivery any time.</p>
+      </div>
+      <div class="visit">
+        <div class="visit__hours" data-reveal>
+          <div class="visit__hours-head">
+            <h3>Opening hours</h3>
+            <span class="open-pill" data-open-pill>Checking…</span>
+          </div>
+          <ul class="hours-list" data-hours-list>
+            <li class="hours-row closed" data-day="1"><span>Monday</span><span>Closed</span></li>
+            <li class="hours-row" data-day="2"><span>Tuesday</span><span>4:00 – 10:30 pm</span></li>
+            <li class="hours-row" data-day="3"><span>Wednesday</span><span>4:00 – 10:30 pm</span></li>
+            <li class="hours-row" data-day="4"><span>Thursday</span><span>4:00 – 10:30 pm</span></li>
+            <li class="hours-row" data-day="5"><span>Friday</span><span>12:00 – 11:30 pm</span></li>
+            <li class="hours-row" data-day="6"><span>Saturday</span><span>12:00 – 11:30 pm</span></li>
+            <li class="hours-row" data-day="0"><span>Sunday</span><span>12:00 – 10:30 pm</span></li>
+          </ul>
+          <p class="visit__phone"><a href="tel:905-990-6746">(905) 990-6746</a> · <a href="mailto:sorannosrestaurant@gmail.com">Email us</a></p>
+        </div>
+        <div class="visit__where" data-reveal data-reveal-delay="1">
+          <div class="visit__map">
+            <iframe title="Map showing Soranno's at 341 Lakeshore Road East, Port Credit, Mississauga" src="https://www.google.com/maps?q=341+Lakeshore+Road+East+Mississauga+Ontario&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <div class="visit__info">
+            <p class="visit__addr">341 Lakeshore Road East<span>Port Credit, Mississauga · Ontario L5G 1E7</span></p>
+            <div class="visit__cta">
+              <a href="reservations.html" class="btn">Reserve a Table <span class="ar">↗</span></a>
+              <a href="https://www.google.com/maps/search/?api=1&query=341+Lakeshore+Road+East+Mississauga" target="_blank" rel="noopener" class="btn btn--ghost">Get Directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gold marquee ===== -->
+  <div class="marquee marquee--gold" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Once you step foot in Soranno's</span><span>you are officially family</span>
+    </div>
+  </div>
+
+</main>
+
+<!-- ===== Footer (shared) ===== -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <span class="nav__logo">Soranno<b>'s</b></span>
+      <p>A small family-run kitchen serving homemade Italian comfort food in the heart of Port Credit, Mississauga.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact &amp; Catering</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Order</h4>
+      <ul>
+        <li><a href="https://www.doordash.com/store/soranno's-mississauga-23065019/?pickup=false" target="_blank" rel="noopener">DoorDash</a></li>
+        <li><a href="https://www.skipthedishes.com/sorannos-341-lakeshore-road-east" target="_blank" rel="noopener">Skip the Dishes</a></li>
+        <li><a href="https://www.ubereats.com/ca/store/sorannos/-TlJHARNWV-1SRSMKIVakw?diningMode=DELIVERY" target="_blank" rel="noopener">Uber Eats</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Visit</h4>
+      <ul>
+        <li>341 Lakeshore Road East</li>
+        <li>Port Credit, Mississauga</li>
+        <li>Ontario · L5G 1E7</li>
+        <li><a href="tel:905-990-6746">(905) 990-6746</a></li>
+        <li><a href="mailto:sorannosrestaurant@gmail.com">Email us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <span>© <span data-year>2026</span> Soranno's Restaurant</span>
+    <span>Buon appetito.</span>
+    <span class="footer__credit">Website designed &amp; built by <a href="https://goofturtles.github.io/portfolio/" target="_blank" rel="noopener">Arjun Sharma</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

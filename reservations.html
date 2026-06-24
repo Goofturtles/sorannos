@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reservations | Soranno's Restaurant</title>
+<meta name="description" content="Reserve a table at Soranno's, a family-run Italian restaurant in Port Credit, Mississauga. Tell us your party size, date and time and we'll get you the best seats we can. (905) 990-6746." />
+<meta name="theme-color" content="#190d08" />
+<link rel="canonical" href="https://www.sorannosrestaurant.com/reservations.html" />
+<meta property="og:title" content="Reservations | Soranno's Restaurant" />
+<meta property="og:description" content="Reserve a table at Soranno's in Port Credit, Mississauga. Date night, family Sundays, or a big group — we'll get you the best seats we can." />
+<meta property="og:type" content="restaurant" />
+<meta property="og:image" content="https://static.wixstatic.com/media/3b8d86_f3d628f56dd24a849d340a6eb0064881~mv2.png/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/p.png" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23190d08'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23c0392b' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+
+<style>
+  /* Scoped tweaks for the reservation layout — uses only existing design tokens */
+  .res-split { align-items: start; }
+  .res-info { display: grid; gap: 1.6rem; }
+  .res-info .info { height: 100%; }
+  .res-reassure { font-family: var(--f-serif); font-style: italic; color: var(--gold-soft); font-size: 1.15rem; margin-top: 0.4rem; }
+  .res-form__head { margin-bottom: 1.8rem; }
+  .res-form__head .display { font-size: clamp(2rem, 4.6vw, 3.4rem); margin: 0.9rem 0 0.6rem; }
+  .res-form__head p { color: var(--cream-dim); max-width: 52ch; }
+</style>
+</head>
+<body>
+
+<!-- ===== Nav (shared) ===== -->
+<header class="nav">
+  <a href="index.html" class="nav__logo" aria-label="Soranno's home">Soranno<b>'s</b></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="our-story.html" class="nav__link">Our Story</a>
+    <a href="menu.html" class="nav__link">Menu</a>
+    <a href="experiences.html" class="nav__link">Experiences</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </nav>
+  <div class="nav__cta">
+    <a href="reservations.html" class="btn">Reserve a Table <span class="ar">↗</span></a>
+  </div>
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== Fullscreen menu (shared) ===== -->
+<div class="menu-overlay">
+  <div class="menu-overlay__top">
+    <span class="nav__logo">Soranno<b>'s</b></span>
+  </div>
+  <nav class="menu-overlay__list" aria-label="Overlay">
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="index.html"><span class="menu-overlay__num">01</span> Home</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="our-story.html"><span class="menu-overlay__num">02</span> Our Story</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="menu.html"><span class="menu-overlay__num">03</span> Menu</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="experiences.html"><span class="menu-overlay__num">04</span> Experiences</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="reservations.html"><span class="menu-overlay__num">05</span> Reservations</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="contact.html"><span class="menu-overlay__num">06</span> Contact</a></div>
+  </nav>
+  <div class="menu-overlay__foot">
+    <span>341 Lakeshore Road East · Port Credit, Mississauga</span>
+    <span><a href="tel:905-990-6746">(905) 990-6746</a> · <a href="mailto:sorannosrestaurant@gmail.com">Email us</a></span>
+    <span><a href="https://www.instagram.com/sorannosrestaurant/" target="_blank" rel="noopener">@sorannosrestaurant</a></span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===== Page head ===== -->
+  <section class="pagehead">
+    <div class="pagehead__media">
+      <img src="https://static.wixstatic.com/media/3b8d86_773900f94806421791dcde2cb927ce29~mv2.jpg/v1/fill/w_1920,h_1100,al_c,q_88,enc_auto/p.jpg" alt="A Soranno's table set with their signature plates, ready for guests" />
+    </div>
+    <div class="pagehead__inner">
+      <div class="pagehead__crumb"><a href="index.html">Home</a> · Reservations</div>
+      <h1 class="pagehead__title">Reserve a <em>Table.</em></h1>
+    </div>
+  </section>
+
+  <!-- ===== Reservation form + info ===== -->
+  <section class="section">
+    <div class="wrap split res-split">
+
+      <!-- Left: the form -->
+      <div class="split__body">
+        <div class="res-form__head" data-reveal>
+          <span class="eyebrow eyebrow--num">01 — Request a table</span>
+          <h2 class="display">Pull up a chair.</h2>
+          <p>Tell us a few details and we'll get you the best seats we can. For same-day or large parties, please call us directly.</p>
+        </div>
+
+        <form class="form" data-reveal data-reveal-delay="1"
+              data-mailto="sorannosrestaurant@gmail.com"
+              data-subject="Reservation request — Soranno's">
+          <div class="form-row">
+            <div class="field">
+              <label for="res-name">Full name</label>
+              <input type="text" id="res-name" name="Full name" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="res-phone">Phone</label>
+              <input type="tel" id="res-phone" name="Phone" placeholder="(905) 000-0000" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="res-email">Email</label>
+            <input type="email" id="res-email" name="Email" placeholder="you@email.com" required />
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="res-party">Party size</label>
+              <select id="res-party" name="Party size">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+                <option value="9">9 guests</option>
+                <option value="10">10 guests</option>
+                <option value="10+">10+ (we'll call to confirm)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="Date" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="res-time">Time</label>
+              <select id="res-time" name="Time">
+                <option value="" selected>Select a time</option>
+                <option value="12:00pm">12:00pm</option>
+                <option value="12:30pm">12:30pm</option>
+                <option value="1:00pm">1:00pm</option>
+                <option value="1:30pm">1:30pm</option>
+                <option value="2:00pm">2:00pm</option>
+                <option value="4:00pm">4:00pm</option>
+                <option value="4:30pm">4:30pm</option>
+                <option value="5:00pm">5:00pm</option>
+                <option value="5:30pm">5:30pm</option>
+                <option value="6:00pm">6:00pm</option>
+                <option value="6:30pm">6:30pm</option>
+                <option value="7:00pm">7:00pm</option>
+                <option value="7:30pm">7:30pm</option>
+                <option value="8:00pm">8:00pm</option>
+                <option value="8:30pm">8:30pm</option>
+                <option value="9:00pm">9:00pm</option>
+                <option value="9:30pm">9:30pm</option>
+                <option value="10:00pm">10:00pm</option>
+                <option value="10:30pm">10:30pm</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="res-seating">Seating preference</label>
+              <select id="res-seating" name="Seating preference">
+                <option value="No preference" selected>No preference</option>
+                <option value="Indoor">Indoor</option>
+                <option value="Patio">Patio</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="res-notes">Special requests</label>
+            <textarea id="res-notes" name="Special requests" rows="4" placeholder="Birthday, anniversary, allergies, high chair, accessibility — anything we should know."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Request Reservation <span class="ar">↗</span></button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+          <p class="form__note">Reservations are confirmed by phone or email — or call us directly at <a href="tel:905-990-6746">(905) 990-6746</a>.</p>
+        </form>
+      </div>
+
+      <!-- Right: info panel -->
+      <div class="res-info" data-reveal data-reveal-delay="1">
+        <div class="info">
+          <h3>Hours</h3>
+          <div class="hours-row closed"><span>Monday</span><span>Closed</span></div>
+          <div class="hours-row"><span>Tue – Thu</span><span>4:00pm – 10:30pm</span></div>
+          <div class="hours-row"><span>Fri – Sat</span><span>12:00pm – 11:30pm</span></div>
+          <div class="hours-row"><span>Sunday</span><span>12:00pm – 10:30pm</span></div>
+          <p class="res-reassure">Walk-ins are always welcome.</p>
+        </div>
+
+        <div class="info">
+          <h3>Where</h3>
+          <p class="big">341 Lakeshore Road East</p>
+          <p>Port Credit, Mississauga<br>Ontario · L5G 1E7</p>
+          <p style="margin-top:1rem"><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=341+Lakeshore+Road+East+Mississauga" target="_blank" rel="noopener">Get directions <span class="ar">→</span></a></p>
+        </div>
+
+        <div class="info">
+          <h3>Reach us</h3>
+          <p class="big"><a href="tel:905-990-6746">(905) 990-6746</a></p>
+          <p><a href="mailto:sorannosrestaurant@gmail.com">sorannosrestaurant@gmail.com</a></p>
+          <p style="margin-top:1rem">We'll confirm every request personally by phone or email — usually within the same day we're open.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Reassurance band ===== -->
+  <section class="section section--tight section--paper">
+    <div class="wrap section-head" data-reveal style="margin-bottom:0">
+      <span class="eyebrow eyebrow--num">02 — A seat at our table</span>
+      <h2 class="display">Once you step foot in,<br>you're family.</h2>
+      <p>Big group, quiet date night, or a long Sunday lunch on the patio — tell us what you're celebrating and we'll set the table for it.</p>
+    </div>
+  </section>
+
+  <!-- ===== Gold marquee ===== -->
+  <div class="marquee marquee--gold" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Homemade pasta</span><span>Slow-cooked comfort</span><span>A table where everyone is family</span><span>Buon appetito</span>
+    </div>
+  </div>
+
+</main>
+
+<!-- ===== Footer (shared) ===== -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <span class="nav__logo">Soranno<b>'s</b></span>
+      <p>A small family-run kitchen serving homemade Italian comfort food in the heart of Port Credit, Mississauga.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact &amp; Catering</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Order</h4>
+      <ul>
+        <li><a href="https://www.doordash.com/store/soranno's-mississauga-23065019/?pickup=false" target="_blank" rel="noopener">DoorDash</a></li>
+        <li><a href="https://www.skipthedishes.com/sorannos-341-lakeshore-road-east" target="_blank" rel="noopener">Skip the Dishes</a></li>
+        <li><a href="https://www.ubereats.com/ca/store/sorannos/-TlJHARNWV-1SRSMKIVakw?diningMode=DELIVERY" target="_blank" rel="noopener">Uber Eats</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Visit</h4>
+      <ul>
+        <li>341 Lakeshore Road East</li>
+        <li>Port Credit, Mississauga</li>
+        <li>Ontario · L5G 1E7</li>
+        <li><a href="tel:905-990-6746">(905) 990-6746</a></li>
+        <li><a href="mailto:sorannosrestaurant@gmail.com">Email us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <span>© <span data-year>2026</span> Soranno's Restaurant</span>
+    <span>Buon appetito.</span>
+    <span class="footer__credit">Website designed &amp; built by <a href="https://goofturtles.github.io/portfolio/" target="_blank" rel="noopener">Arjun Sharma</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

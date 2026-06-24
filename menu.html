@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Menu | Soranno's Restaurant</title>
+<meta name="description" content="The Soranno's menu — traditional Italian and European flavours with a personal twist. Slow-cooked mains, homemade pasta, starters, desserts and a full coffee bar. Dine in, pickup, delivery and catering in Port Credit, Mississauga." />
+<meta name="theme-color" content="#190d08" />
+<link rel="canonical" href="https://www.sorannosrestaurant.com/menu.html" />
+<meta property="og:title" content="Menu | Soranno's Restaurant" />
+<meta property="og:description" content="Traditional Italian and European flavours with a personal twist — slow-cooked mains, homemade pasta, starters and desserts. Dine in, pickup, delivery or catering in Port Credit." />
+<meta property="og:type" content="restaurant" />
+<meta property="og:image" content="https://static.wixstatic.com/media/3b8d86_f3d628f56dd24a849d340a6eb0064881~mv2.png/v1/fill/w_1200,h_900,al_c,q_85,enc_auto/p.png" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23190d08'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23c0392b' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+
+<style>
+  /* Page-scoped helpers — built only from existing tokens. */
+  .menu-intro { max-width: 64ch; margin: 0 auto clamp(2.4rem, 5vw, 3.6rem); text-align: center; }
+  .menu-intro p { color: var(--cream-dim); font-size: 1.18rem; }
+  .menu-intro p + p { margin-top: 0.9rem; }
+  .menu-intro .script { font-size: clamp(2rem, 5vw, 3.2rem); display: block; margin-bottom: 0.6rem; }
+  .filter { justify-content: center; }
+  .menu-cta-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 2rem; }
+  .menu-cta-catering { font-family: var(--f-serif); font-style: italic; color: var(--ink-dim); margin-top: 1.6rem; text-align: center; }
+  .menu-cta-catering a { color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+</style>
+</head>
+<body>
+
+<!-- ===== Nav (shared) ===== -->
+<header class="nav">
+  <a href="index.html" class="nav__logo" aria-label="Soranno's home">Soranno<b>'s</b></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="our-story.html" class="nav__link">Our Story</a>
+    <a href="menu.html" class="nav__link active">Menu</a>
+    <a href="experiences.html" class="nav__link">Experiences</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </nav>
+  <div class="nav__cta">
+    <a href="reservations.html" class="btn">Reserve a Table <span class="ar">↗</span></a>
+  </div>
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== Fullscreen menu (shared) ===== -->
+<div class="menu-overlay">
+  <div class="menu-overlay__top">
+    <span class="nav__logo">Soranno<b>'s</b></span>
+  </div>
+  <nav class="menu-overlay__list" aria-label="Overlay">
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="index.html"><span class="menu-overlay__num">01</span> Home</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="our-story.html"><span class="menu-overlay__num">02</span> Our Story</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="menu.html"><span class="menu-overlay__num">03</span> Menu</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="experiences.html"><span class="menu-overlay__num">04</span> Experiences</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="reservations.html"><span class="menu-overlay__num">05</span> Reservations</a></div>
+    <div class="menu-overlay__item"><a class="menu-overlay__link" href="contact.html"><span class="menu-overlay__num">06</span> Contact</a></div>
+  </nav>
+  <div class="menu-overlay__foot">
+    <span>341 Lakeshore Road East · Port Credit, Mississauga</span>
+    <span><a href="tel:905-990-6746">(905) 990-6746</a> · <a href="mailto:sorannosrestaurant@gmail.com">Email us</a></span>
+    <span><a href="https://www.instagram.com/sorannosrestaurant/" target="_blank" rel="noopener">@sorannosrestaurant</a></span>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ===== Page header ===== -->
+  <section class="pagehead">
+    <div class="pagehead__media">
+      <img src="https://static.wixstatic.com/media/3b8d86_ddd8e9eccd004c8d9a784be268075127~mv2.jpg/v1/fill/w_1920,h_1100,al_c,q_88,enc_auto/p.jpg" alt="A homemade Italian dish at Soranno's" />
+    </div>
+    <div class="pagehead__inner">
+      <p class="pagehead__crumb"><a href="index.html">Home</a> · Menu</p>
+      <h1 class="pagehead__title">The <em>Menu.</em></h1>
+    </div>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee marquee--red" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Homemade pasta</span><span>Slow-cooked mains</span><span>Made in-house</span><span>Catering available</span><span>Buon appetito</span>
+    </div>
+  </div>
+
+  <!-- ===== Intro + filter ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="menu-intro" data-reveal>
+        <span class="eyebrow eyebrow--num">01 — The kitchen</span>
+        <span class="script">A little taste of Italy.</span>
+        <p>Soranno's serves up the same traditional Italian and European flavours they grew up with — with their own personal twist.</p>
+        <p>Catering is available for parties and events. To dine in, reserve a table; to take it home, order pickup or delivery — the details are at the bottom of the page.</p>
+      </div>
+
+      <div class="filter" role="group" aria-label="Filter menu by category">
+        <button class="filter__btn active" data-filter="all">All</button>
+        <button class="filter__btn" data-filter="feature">Feature</button>
+        <button class="filter__btn" data-filter="starters">Starters</button>
+        <button class="filter__btn" data-filter="mains">Mains</button>
+        <button class="filter__btn" data-filter="pasta">Pasta</button>
+        <button class="filter__btn" data-filter="sides">Sides</button>
+        <button class="filter__btn" data-filter="desserts">Desserts</button>
+        <button class="filter__btn" data-filter="drinks">Drinks</button>
+      </div>
+
+      <!-- ===== Feature menu ===== -->
+      <section class="menu-cat" data-cat="feature">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Feature Menu</h2>
+          <span class="menu-cat__note">Seasonal options, hand-picked by the Soranno's team.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Frittura Mista Appetizer</span><span class="menu-item__leader"></span><span class="menu-item__price">$25.99</span></div>
+          <p class="menu-item__desc">Fried calamari, breaded shrimp. Served with lemon and chipotle mayo.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Lamb Shank Dinner</span><span class="menu-item__leader"></span><span class="menu-item__price">$43.99</span></div>
+          <p class="menu-item__desc">6-hour slow cooked lamb shoulder with an olive oil and herb marination. Served with seasonal veggies, French fries + garlic bread.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Fish and Chips</span><span class="menu-item__leader"></span><span class="menu-item__price">$23.99</span></div>
+          <p class="menu-item__desc">Breaded haddock. Served with fries, tartar sauce + lemon.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">8 oz Ontario Blade Steak Dinner</span><span class="menu-item__leader"></span><span class="menu-item__price">$32.99</span></div>
+          <p class="menu-item__desc">Served with seasonal veggies and French fries.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Chicken Parmigiana Dinner</span><span class="menu-item__leader"></span><span class="menu-item__price">$31.99</span></div>
+          <p class="menu-item__desc">Breaded chicken with mozzarella in a marinara sauce. Served with a side of ravioli in tomato sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Eggplant Parmigiana Dinner</span><span class="menu-item__leader"></span><span class="menu-item__price">$29.99</span></div>
+          <p class="menu-item__desc">Thinly sliced fried eggplant layered with tomato sauce, provolone &amp; mozzarella. Baked to perfection. Served with seasonal veggies, French fries.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Veal Parmigiana Dinner</span><span class="menu-item__leader"></span><span class="menu-item__price">$35.99</span></div>
+          <p class="menu-item__desc">Breaded veal with mozzarella in a marinara sauce. Served with 7-cheese tortellini in a vodka rosé sauce.</p>
+        </div>
+      </section>
+
+      <!-- ===== Starters ===== -->
+      <section class="menu-cat" data-cat="starters">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Let's Start</h2>
+          <span class="menu-cat__note">Appetizers &amp; things to share.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Mozzarella Sticks</span><span class="menu-item__leader"></span><span class="menu-item__price">$15.99</span></div>
+          <p class="menu-item__desc">8 pieces.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Mini Arancini</span><span class="menu-item__leader"></span><span class="menu-item__price">$16.99</span></div>
+          <p class="menu-item__desc">Set of 4.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Fried Calamari</span><span class="menu-item__leader"></span><span class="menu-item__price">$20.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Gourmet Veal Meatballs</span><span class="menu-item__leader"></span><span class="menu-item__price">$18.99</span></div>
+          <p class="menu-item__desc">Set of 5.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Garlic Bread</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.99</span></div>
+          <p class="menu-item__desc">7 slices.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Bruschetta</span><span class="menu-item__leader"></span><span class="menu-item__price">$16.99</span></div>
+          <p class="menu-item__desc">Diced tomatoes, oregano, olive oil, feta. 4 pieces.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">8 Piece Chicken Wings</span><span class="menu-item__leader"></span><span class="menu-item__price">$18.99</span></div>
+          <p class="menu-item__desc">Maple BBQ / BBQ / Spicy / Plum / Ranch / Caesar.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">16 Piece Chicken Wings</span><span class="menu-item__leader"></span><span class="menu-item__price">$24.99</span></div>
+          <p class="menu-item__desc">Maple BBQ / BBQ / Spicy / Plum / Ranch / Caesar.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Lamb Speducci</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Set of 6.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Tony's Hot Pepper Spread</span><span class="menu-item__leader"></span><span class="menu-item__price">$12.99</span></div>
+          <p class="menu-item__desc">Pureed eggplant, roasted red peppers and mild-to-medium spices. Served with 6 pieces of garlic bread.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Antipasto Della Casa</span><span class="menu-item__leader"></span><span class="menu-item__price">From $24.99</span></div>
+          <p class="menu-item__desc">Lamb speducci, arancini, mozzarella sticks, 1/2 order fried calamari. For 2 $24.99 · For 3 $28.99 · For 4 $32.99 · For 5 $37.99 · For 6 $42.99.</p>
+        </div>
+      </section>
+
+      <!-- ===== Mains ===== -->
+      <section class="menu-cat" data-cat="mains">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Mains</h2>
+          <span class="menu-cat__note">Served with a side of fries and a can of pop or bottled water. Burgers are 100% Angus beef. Add a patty $8, add cheese $3.99. Upgrade to sweet potato fries, onion rings or poutine $6, salad $7, drink upgrade $5.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Veggie Sandwich</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Zucchini, mushrooms, mozzarella, sun-dried tomatoes.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Italian Burger</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Sun-dried tomatoes, mozzarella + pesto.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Veal Sandwich</span><span class="menu-item__leader"></span><span class="menu-item__price">$23.99</span></div>
+          <p class="menu-item__desc">Homemade sauce, mozzarella, mushrooms, onions.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">7 oz Steak Sandwich</span><span class="menu-item__leader"></span><span class="menu-item__price">$28.99</span></div>
+          <p class="menu-item__desc">Swiss cheese, mushrooms, onions.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Italian Poutine</span><span class="menu-item__leader"></span><span class="menu-item__price">$17.99</span></div>
+          <p class="menu-item__desc">Sun-dried tomatoes, pancetta, mushrooms, onions.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Eggplant Parmigiana Sandwich</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Thinly sliced fried eggplant, tomato sauce, provolone &amp; mozzarella, in a Calabrese panino.</p>
+        </div>
+      </section>
+
+      <!-- ===== Pasta ===== -->
+      <section class="menu-cat" data-cat="pasta">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Pasta</h2>
+          <span class="menu-cat__note">Add grilled chicken, shrimp, grilled steak or salmon $11.99. Add portobello $5. Served with garlic bread and parmesan.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Pasta Alfredo</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Mushrooms, onions + garlic.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Spaghetti with Veal Meatballs</span><span class="menu-item__leader"></span><span class="menu-item__price">$24.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Pesto Pasta</span><span class="menu-item__leader"></span><span class="menu-item__price">$23.99</span></div>
+          <p class="menu-item__desc">Nut-free pesto with basil, cheese + garlic.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Homemade Ravioli</span><span class="menu-item__leader"></span><span class="menu-item__price">$25.99</span></div>
+          <p class="menu-item__desc">Spinach and ricotta stuffed, choice of sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Penne alla Vodka</span><span class="menu-item__leader"></span><span class="menu-item__price">$27.99</span></div>
+          <p class="menu-item__desc">Vodka rosé sauce (1oz vodka) with pancetta + garlic.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Homemade Potato Gnocchi</span><span class="menu-item__leader"></span><span class="menu-item__price">$27.99</span></div>
+          <p class="menu-item__desc">Tomato sauce with mushrooms, onions and pancetta.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Bolognese</span><span class="menu-item__leader"></span><span class="menu-item__price">$25.99</span></div>
+          <p class="menu-item__desc">Homemade tomato sauce with ground beef and onions.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Lobster and Shrimp Ravioli</span><span class="menu-item__leader"></span><span class="menu-item__price">$39.99</span></div>
+          <p class="menu-item__desc">Homemade lobster rosé sauce with sautéed shrimp, lobster tail and claw.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Homemade Lasagna</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Ground beef, ricotta, mozzarella, tomato sauce.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Spinach and Ricotta Cannelloni</span><span class="menu-item__leader"></span><span class="menu-item__price">$22.99</span></div>
+          <p class="menu-item__desc">Set of 4. Homemade tomato sauce.</p>
+        </div>
+      </section>
+
+      <!-- ===== Sides & Salads ===== -->
+      <section class="menu-cat" data-cat="sides">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Sides &amp; Salads</h2>
+          <span class="menu-cat__note">Large &amp; small portions available.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">French Fries</span><span class="menu-item__leader"></span><span class="menu-item__price">$12.50</span></div>
+          <p class="menu-item__desc">Large $12.50 · Small $9.25</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Sweet Potato Fries</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.99</span></div>
+          <p class="menu-item__desc">Large $13.99 · Small $10.99</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Onion Rings</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.99</span></div>
+          <p class="menu-item__desc">Large $13.99 · Small $10.99</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Poutine</span><span class="menu-item__leader"></span><span class="menu-item__price">$15.99</span></div>
+          <p class="menu-item__desc">Large $15.99 · Small $12.99</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Greek / Caesar / House Salad</span><span class="menu-item__leader"></span><span class="menu-item__price">$14.99</span></div>
+          <p class="menu-item__desc">Add grilled chicken, shrimp, 8oz steak or salmon $11.99. Caesar contains bacon. Large $14.99 · Small $11.99</p>
+        </div>
+      </section>
+
+      <!-- ===== Desserts ===== -->
+      <section class="menu-cat" data-cat="desserts">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Desserts</h2>
+          <span class="menu-cat__note">A sweet finish, the Italian way.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Tiramisu</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.25</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Tartufo</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.25</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Cheesecake Factory Cheesecake</span><span class="menu-item__leader"></span><span class="menu-item__price">$12.25</span></div>
+          <p class="menu-item__desc">Dulce de Leche Caramel, Godiva Double Chocolate, Vanilla Bean, or White Chocolate Raspberry Truffle.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Gelato Milkshake</span><span class="menu-item__leader"></span><span class="menu-item__price">$12.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Cannoli</span><span class="menu-item__leader"></span><span class="menu-item__price">$14.50</span></div>
+          <p class="menu-item__desc">Set of 4 $14.50 · Set of 2 $9.25.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Gelato</span><span class="menu-item__leader"></span><span class="menu-item__price">$11.99</span></div>
+          <p class="menu-item__desc">Limone, Mango, Nutella, Strawberry, Pistachio with toasted almonds. Large $11.99 · Small $9.99.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Gelato Affogato</span><span class="menu-item__leader"></span><span class="menu-item__price">$13.99</span></div>
+          <p class="menu-item__desc">Shot of espresso over Italian gelato.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Spike Your Gelato</span><span class="menu-item__leader"></span><span class="menu-item__price">$16.00</span></div>
+          <p class="menu-item__desc">1oz of liquor in your gelato.</p>
+        </div>
+      </section>
+
+      <!-- ===== Drinks + Coffee ===== -->
+      <section class="menu-cat" data-cat="drinks">
+        <div class="menu-cat__head" data-reveal>
+          <h2 class="menu-cat__title">Drinks + Coffee</h2>
+          <span class="menu-cat__note">From the espresso bar to the bottle.</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Coffee</span><span class="menu-item__leader"></span><span class="menu-item__price">$3.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Espresso</span><span class="menu-item__leader"></span><span class="menu-item__price">$3.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Americano</span><span class="menu-item__leader"></span><span class="menu-item__price">$4.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Cappuccino</span><span class="menu-item__leader"></span><span class="menu-item__price">$6.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Latte</span><span class="menu-item__leader"></span><span class="menu-item__price">$7.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Ice Latte</span><span class="menu-item__leader"></span><span class="menu-item__price">$6.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Hot Chocolate</span><span class="menu-item__leader"></span><span class="menu-item__price">$5.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Pop</span><span class="menu-item__leader"></span><span class="menu-item__price">$3.85</span></div>
+          <p class="menu-item__desc">Iced Tea, Coke, Ginger Ale, Club Soda.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">San Pellegrino Sodas</span><span class="menu-item__leader"></span><span class="menu-item__price">$5.25</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Brio</span><span class="menu-item__leader"></span><span class="menu-item__price">$5.25</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Perrier</span><span class="menu-item__leader"></span><span class="menu-item__price">$4.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Bottled Water</span><span class="menu-item__leader"></span><span class="menu-item__price">$3.60</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Apple Juice</span><span class="menu-item__leader"></span><span class="menu-item__price">$5.25</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">Aqua Panna 1L</span><span class="menu-item__leader"></span><span class="menu-item__price">$10.99</span></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__top"><span class="menu-item__name">San Pellegrino Sparkling (Large)</span><span class="menu-item__leader"></span><span class="menu-item__price">$10.99</span></div>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+  <!-- ===== Gold marquee ===== -->
+  <div class="marquee marquee--gold" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Every plate designed in-house</span><span>by Tony &amp; Nadia Soranno</span>
+    </div>
+  </div>
+
+  <!-- ===== Closing CTA ===== -->
+  <section class="section section--paper">
+    <div class="wrap wrap--narrow" style="text-align:center">
+      <div data-reveal>
+        <span class="eyebrow eyebrow--num">02 — Ready when you are</span>
+        <h2 class="display" style="font-size:clamp(2.4rem,6vw,4.6rem);margin:1.1rem 0 1rem">Pull up a chair,<br>or take it home.</h2>
+        <p style="color:var(--ink-dim);font-size:1.15rem;max-width:54ch;margin-inline:auto">Reserve a table for dinner, or order pickup and delivery through your favourite app. Either way, the kitchen's ready.</p>
+        <div class="menu-cta-actions">
+          <a href="reservations.html" class="btn btn--ink">Reserve a Table <span class="ar">↗</span></a>
+          <a href="https://www.doordash.com/store/soranno's-mississauga-23065019/?pickup=false" target="_blank" rel="noopener" class="btn btn--ghost btn--ink">DoorDash</a>
+          <a href="https://www.skipthedishes.com/sorannos-341-lakeshore-road-east" target="_blank" rel="noopener" class="btn btn--ghost btn--ink">Skip the Dishes</a>
+          <a href="https://www.ubereats.com/ca/store/sorannos/-TlJHARNWV-1SRSMKIVakw?diningMode=DELIVERY" target="_blank" rel="noopener" class="btn btn--ghost btn--ink">Uber Eats</a>
+        </div>
+        <p class="menu-cta-catering">Hosting a party or event? <a href="contact.html">Ask us about catering →</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer (shared) ===== -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <span class="nav__logo">Soranno<b>'s</b></span>
+      <p>A small family-run kitchen serving homemade Italian comfort food in the heart of Port Credit, Mississauga.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="reservations.html">Reservations</a></li>
+        <li><a href="contact.html">Contact &amp; Catering</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Order</h4>
+      <ul>
+        <li><a href="https://www.doordash.com/store/soranno's-mississauga-23065019/?pickup=false" target="_blank" rel="noopener">DoorDash</a></li>
+        <li><a href="https://www.skipthedishes.com/sorannos-341-lakeshore-road-east" target="_blank" rel="noopener">Skip the Dishes</a></li>
+        <li><a href="https://www.ubereats.com/ca/store/sorannos/-TlJHARNWV-1SRSMKIVakw?diningMode=DELIVERY" target="_blank" rel="noopener">Uber Eats</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Visit</h4>
+      <ul>
+        <li>341 Lakeshore Road East</li>
+        <li>Port Credit, Mississauga</li>
+        <li>Ontario · L5G 1E7</li>
+        <li><a href="tel:905-990-6746">(905) 990-6746</a></li>
+        <li><a href="mailto:sorannosrestaurant@gmail.com">Email us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <span>© <span data-year>2026</span> Soranno's Restaurant</span>
+    <span>Buon appetito.</span>
+    <span class="footer__credit">Website designed &amp; built by <a href="https://goofturtles.github.io/portfolio/" target="_blank" rel="noopener">Arjun Sharma</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
